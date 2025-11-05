@@ -18,5 +18,7 @@ The solution is highly effective because it integrates two key components:
 
 ## 📄 Key Files
 
+| File Name | Description |
+| :--- | :--- |
 | **`spotikast_recommender.py`** | **The main implementation.** Contains the `Recommender` class with the Thompson Sampling logic and optimal subset selection. |
 | **`solution_approach.pdf`** | **Full Technical Analysis.** Detailed document outlining the mathematical justification for the **Thompson Sampling adaptation** (the weighted sampling/mean score) and optimization strategy. |
